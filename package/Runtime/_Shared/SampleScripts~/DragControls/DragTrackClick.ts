@@ -80,7 +80,7 @@ export class DragTrackClick extends Behaviour {
                 obj.parent.updateWorldMatrix(true, false);
                 _point.copy(worldPoint);
                 obj.parent.worldToLocal(_point).sub(rest.position);
-                return drag.axis === DragAxis.X ? _point.x : drag.axis === DragAxis.Y ? _point.y : _point.z;
+                return drag.slide.axis === DragAxis.X ? _point.x : drag.slide.axis === DragAxis.Y ? _point.y : _point.z;
             }
             case DragMode.HingeRotate: {
                 if (!drag.getModeOrigin(_pivot) || !drag.getModeAxis(_axis)) return null;

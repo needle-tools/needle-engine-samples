@@ -113,7 +113,7 @@ export class RobotArmIK extends Behaviour {
             const free = Math.abs(drag.hinge.rangeAngle) >= 360;
             this.chain.push({
                 drag, object,
-                axis: _axes[drag.axis ?? DragAxis.X].clone(),
+                axis: _axes[drag.hinge.axis ?? DragAxis.X].clone(),
                 // read here, before anything moves, so the DragControls and this agree on rest
                 rest: drag.getRestPose()?.quaternion.clone() ?? object.quaternion.clone(),
                 angle: 0,
