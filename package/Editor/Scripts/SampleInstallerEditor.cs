@@ -28,7 +28,7 @@ namespace Needle.Engine
 				if (!OpenIfPossible(false))
 				{
 #if UNITY_6000_0_OR_NEWER
-					var installer = Object.FindFirstObjectByType<SampleInstaller>();
+					var installer = Object.FindAnyObjectByType<SampleInstaller>();
 #else
 					var installer = Object.FindObjectOfType<SampleInstaller>();
 #endif
@@ -75,7 +75,7 @@ namespace Needle.Engine
 		private static bool OpenIfPossible(bool force)
 		{
 #if UNITY_6000_0_OR_NEWER
-			var installer = Object.FindFirstObjectByType<SampleInstaller>();
+			var installer = Object.FindAnyObjectByType<SampleInstaller>();
 #else
 			var installer = Object.FindObjectOfType<SampleInstaller>();
 #endif
