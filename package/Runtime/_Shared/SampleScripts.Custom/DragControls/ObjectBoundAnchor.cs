@@ -111,7 +111,9 @@ namespace Needle.Typescript.GeneratedComponents
 			if (!target && transform.parent) target = transform.parent;
 			if (!target)
 			{
-				Debug.LogWarning($"{name}: ObjectBoundAnchor has no target and no parent to fall back to", this);
+				// a freshly added component in the editor has no target yet, only warn at runtime
+				if (Application.isPlaying)
+					Debug.LogWarning($"{name}: ObjectBoundAnchor has no target and no parent to fall back to", this);
 				return;
 			}
 			Refresh();
