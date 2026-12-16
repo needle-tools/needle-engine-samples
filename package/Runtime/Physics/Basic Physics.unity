@@ -1567,6 +1567,7 @@ GameObject:
   - component: {fileID: 784234925}
   - component: {fileID: 784234927}
   - component: {fileID: 784234928}
+  - component: {fileID: 784239001}
   m_Layer: 0
   m_Name: Export
   m_TagString: EditorOnly
@@ -1594,6 +1595,28 @@ MonoBehaviour:
   - Name: '@needle-tools/samples-scripts'
     VersionOrPath: Packages/com.needle.engine-samples/Runtime/_Shared/SampleScripts.npmdef
     Guid: a54d66e790a1fe74b86cebd5eae8145d
+--- !u!114 &784239001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 784234922}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52882cd15871496cba5a3596b2e735c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Needle.Engine.Gltf.NeedleCompressionSettings, Needle.Engine.GltfExport
+  DefaultTextureFormat: 1
+  TextureMaxSize: 8192
+  GenerateTextureLODs: 1
+  UseMaxSize: 1
+  LODsMaxSize: 128
+  MeshCompression: 10
+  GenerateMeshLODs: 1
+  TextureOverrides:
+  - {fileID: 11400000, guid: 31c2c65b6ce144549ee8d866f39e58a3, type: 2}
+  MeshOverrides: []
 --- !u!4 &784234924
 Transform:
   m_ObjectHideFlags: 0
